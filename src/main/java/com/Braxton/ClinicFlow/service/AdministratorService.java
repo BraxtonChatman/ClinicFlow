@@ -63,7 +63,7 @@ public class AdministratorService {
 
         patient.setActive(true);
         patient.setCreatedAt(LocalDateTime.now());
-        
+
         return patientRepository.save(patient);
     }
 }
