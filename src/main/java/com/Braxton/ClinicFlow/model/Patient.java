@@ -35,7 +35,7 @@ public class Patient {
     private LocalDateTime createdAt = LocalDateTime.now();
 
     public Patient() {}
-    
+
     public Long getId() {
         return id;
     }
